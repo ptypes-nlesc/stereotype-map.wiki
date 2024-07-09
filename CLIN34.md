@@ -1,5 +1,5 @@
 ## Computational linguistics conference
-[CLIN34](https://clin34.leidenuniv.nl/)
+https://clin34.leidenuniv.nl/
 
 ### On stereotypes in online pornography: the use of topic modelling.
 
